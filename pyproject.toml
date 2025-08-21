@@ -1,0 +1,7 @@
+[project]
+name = "PKU-Autotest"
+version = "0.1.0"
+description = "Automate PKU online test"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ['requests', 'selenium']
