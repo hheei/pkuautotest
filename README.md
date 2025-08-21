@@ -17,7 +17,7 @@ PKU-Autotest is a Python automation tool designed to automate online tests on th
 ### Installation
 
 ```bash
-pip3 install git+https://github.com/yourusername/pkuautotest.git
+pip3 install git+https://github.com/hheei/pkuautotest.git
 ```   
 
 ### Usage
