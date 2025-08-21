@@ -27,7 +27,7 @@ Now support only for graduate students.
 Run the script with your PKU credentials:
 
 ```bash
-python main.py -u "180000000" -p "a123456"
+pkuautotest -u "180000000" -p "a123456"
 ```
 
 ### Disclaimer

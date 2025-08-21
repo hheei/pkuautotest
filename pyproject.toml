@@ -5,3 +5,6 @@ description = "Automate PKU online test"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ['requests', 'selenium']
+
+[project.scripts]
+pkuautotest = "main:main"
